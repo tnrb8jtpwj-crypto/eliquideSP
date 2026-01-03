@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boutique E-liquides Avancée</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Ma Boutique E-liquides</h1>
+    <nav>
+        <a href="#">Accueil</a>
+        <a href="#">Boutique</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section id="filtres">
+        <button onclick="filtrer('Tous')">Tous</button>
+        <button onclick="filtrer('Fruité')">Fruité</button>
+        <button onclick="filtrer('Menthe')">Menthe</button>
+        <button onclick="filtrer('Tabac')">Tabac</button>
+    </section>
+
+    <section id="produits" class="produits"></section>
+
+    <section id="panier">
+        <h2>Panier</h2>
+        <ul id="liste-panier"></ul>
+        <p>Total : <span id="total">0</span> €</p>
+        <button id="valider">Valider le panier</button>
+    </section>
+
+    <section id="paiement" style="display:none;">
+        <h2>Paiement</h2>
+        <form id="form-paiement">
+            <label>Nom :</label>
+            <input type="text" id="nom" required><br><br>
+            <label>Email :</label>
+            <input type="email" id="email" required><br><br>
+            <button type="submit">Confirmer la commande</button>
+        </form>
+    </section>
+
+    <section id="confirmation" style="display:none;">
+        <h2>Merci pour votre commande !</h2>
+        <p id="message-confirmation"></p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Ma Boutique E-liquides</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
